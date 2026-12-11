@@ -1,7 +1,7 @@
 # Efekan Salman
 
-**NeuroAI researcher** — I build computational models of brains and minds, and I test them with
-pre-registered experiments, ablations and honest negative results.
+**Developer moving into NeuroAI** — I build computational models of brains and minds in Python,
+and I test them with pre-registered experiments, ablations and honest negative results.
 
 Contributor to Meta FAIR's open-source NeuroAI stack ·
 [Website](https://efekansalman.github.io/) · [LinkedIn](https://linkedin.com/in/efekan-salman) · [Medium](https://medium.com/@efekansalman)
