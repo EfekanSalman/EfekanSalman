@@ -14,10 +14,6 @@ Contributor to Meta FAIR's open-source NeuroAI stack ·
 (global workspace, attention schema, higher-order, predictive & recurrent processing). Pre-registered experiments,
 ablations and controls; negative results and my own corrections are reported.
 
-**[fruitfly-neuroai](https://github.com/EfekanSalman/fruitfly-neuroai)** — Can a learning algorithm rediscover known
-sexually dimorphic sensorimotor circuits from the male and female *Drosophila* connectomes (MaleCNS, FlyWire) alone?
-Pre-registration, claim ledger and full reproducibility guide.
-
 **[BrainDecode](https://github.com/EfekanSalman/BrainDecode)** — Decoding visual stimuli from fMRI (BOLD5000) into CLIP space
 with ridge, MLP, BiLSTM and transformer decoders, and reconstructing the images.
 
@@ -34,11 +30,6 @@ LIF neurons, unsupervised STDP learning, winner-take-all inhibition.
 - **[facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)** — foundation model for EEG/MEG/iEEG/fMRI/fNIRS:
   launcher and data-window validation fixes ([#19](https://github.com/facebookresearch/universal-brain/pull/19),
   [#15](https://github.com/facebookresearch/universal-brain/pull/15), under review)
-
-## 🧠 Science communication
-
-**[Brain Atlas](https://efekansalman.github.io/Brain/)** — Interactive, bilingual (TR/EN) 3D neuroscience atlas:
-74 brain systems, 1,200+ topics, 94 research-based simulators, 3,188 in-text citations.
 
 ## 🛠️ Also built
 
