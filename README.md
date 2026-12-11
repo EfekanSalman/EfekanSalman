@@ -1,11 +1,52 @@
-# 💫 About Me:
-A passionate Computational Neuroscience Explorer focused on simulating artificial consciousness, neural decision-making, and biologically inspired systems through code. With a background in computer programming and a deep curiosity for how the brain works, I bridge neuroscience with technology.
+# Efekan Salman
 
+**NeuroAI researcher** — I build computational models of brains and minds, and I test them with
+pre-registered experiments, ablations and honest negative results.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/efekan-salman) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@efekansalman) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@EfekanSalman) 
+Contributor to Meta FAIR's open-source NeuroAI stack ·
+[Website](https://efekansalman.github.io/) · [LinkedIn](https://linkedin.com/in/efekan-salman) · [Medium](https://medium.com/@efekansalman)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+> 🎯 Looking for research roles, internships and collaborations in NeuroAI / computational neuroscience.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🔬 Research
+
+**[NeuroConscious](https://github.com/EfekanSalman/NeuroConscious)** — An agent-based test bed for theories of consciousness
+(global workspace, attention schema, higher-order, predictive & recurrent processing). Pre-registered experiments,
+ablations and controls; negative results and my own corrections are reported.
+
+**[fruitfly-neuroai](https://github.com/EfekanSalman/fruitfly-neuroai)** — Can a learning algorithm rediscover known
+sexually dimorphic sensorimotor circuits from the male and female *Drosophila* connectomes (MaleCNS, FlyWire) alone?
+Pre-registration, claim ledger and full reproducibility guide.
+
+**[BrainDecode](https://github.com/EfekanSalman/BrainDecode)** — Decoding visual stimuli from fMRI (BOLD5000) into CLIP space
+with ridge, MLP, BiLSTM and transformer decoders, and reconstructing the images.
+
+**[neuromorphic-stdp-snn](https://github.com/EfekanSalman/neuromorphic-stdp-snn)** — Spiking neural network in C:
+LIF neurons, unsupervised STDP learning, winner-take-all inhibition.
+
+**[AxonLM-JEPA](https://github.com/EfekanSalman/axonlm-jepa)** — JEPA-style self-supervised pre-training on PubMed abstracts
+(context/target encoders, EMA, VICReg) before language-model fine-tuning.
+
+## 🤝 Open-source contributions
+
+- **[facebookresearch/neuroai](https://github.com/facebookresearch/neuroai)** — fixed a misleading caching example in the
+  `neuralset` tutorial ([merged](https://github.com/facebookresearch/neuroai/commit/cf6257e17657852e465c08afe1d7375393fd6133))
+- **[facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)** — foundation model for EEG/MEG/iEEG/fMRI/fNIRS:
+  launcher and data-window validation fixes ([#19](https://github.com/facebookresearch/universal-brain/pull/19),
+  [#15](https://github.com/facebookresearch/universal-brain/pull/15), under review)
+
+## 🧠 Science communication
+
+**[Brain Atlas](https://efekansalman.github.io/Brain/)** — Interactive, bilingual (TR/EN) 3D neuroscience atlas:
+74 brain systems, 1,200+ topics, 94 research-based simulators, 3,188 in-text citations.
+
+## 🛠️ Also built
+
+[ShipOfFools](https://github.com/EfekanSalman/ShipOfFools) (agent-based social simulation) ·
+[Femicide in Turkey dataset](https://github.com/EfekanSalman/femicide-turkey-data-scraper) (2008–2024 open data) ·
+[PDF Toolkit](https://github.com/EfekanSalman/pdf-toolkit) (offline PDF suite) ·
+LegalVerse (AI for Turkish legal work)
+
+## Tools
+
+PyTorch · NumPy / SciPy · scikit-learn · pandas · C · connectomics (FlyWire) · fMRI · GitHub Actions
